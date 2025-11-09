@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>KBÜ Sınav Sonucu Hesaplama</h1>
+    <p >Vize Sınavı Sonucu</p>
+    <input  type="text" id="Vize">
+    <p >Yıl İçi çalışma puanı Sonucu</p>
+    <input type="text"  id="yilici">
+    <p >Final Sonucu</p>
+    <input type="text"  id="Final">
+    <p>Bütünleme Sonucu</p>
+    <input type="text" id="Butunleme">
+    <br>
+    <br>
+    <br>
+    <label for="devamsiz">Devamsızım</label>
+    <input type="checkbox" value="Devamsızım" name="Devamsızlık" id="devamsiz" >
+    <br>
+    <label for="Sınav">Sınava Girmedim</label>
+    <input type="checkbox" value="Sınava Girmedim" name="Sınava Girmedim" id="Sınav">
+    <br>
+    <br>
+    <button id="hesaplaBtn" type="button" value="Hesapla" style="font-size: medium;" onclick="Hesapla()">Hesapla</button>
+    <br>
+    <br>
+    <input id="Sıfırla" type="button" value="Sıfırla" style="font-size: medium;">
+
+    <p style="font-size: large;">Sonuç</p>
+    <input style="font-size: 50px;" type="text"  readonly  id="Sonuc">
+    <script src="index.js"></script>
+</body>
+</html> 
