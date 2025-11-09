@@ -22,3 +22,6 @@ Yıl içi 58, Bütünleme 55 (Final girilmemiş)
 sinav = 55, basari = 0.458 + 0.655 = 23.2 + 33 = 56.2 → F3 (Başarı <60).
 Devamsız işaretli → F1 (Kaldı).
 Devam var, sınava girmedi = Hayır → F2 (Kaldı).
+
+Kaynaklar
+Ef İlse yapısını tam işlevi için biraz geminiden yardım alınmıştır .
